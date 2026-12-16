@@ -11229,6 +11229,27 @@ PRESET_CATEGORIES = {
         "la_kissff_duo_097", "la_kissff_duo_098", "la_kissff_duo_099",
         "la_kissff_duo_100",
     ],
+
+    "🏺 Living Artifact · Animal Face Formula": [
+        "la_framecut_face_animal_001", "la_framecut_face_animal_002", "la_framecut_face_animal_003",
+        "la_framecut_face_animal_004", "la_framecut_face_animal_005", "la_framecut_face_animal_006",
+        "la_framecut_face_animal_007", "la_framecut_face_animal_008", "la_framecut_face_animal_009",
+        "la_framecut_face_animal_010", "la_framecut_face_animal_011", "la_framecut_face_animal_012",
+        "la_framecut_face_animal_013", "la_framecut_face_animal_014", "la_framecut_face_animal_015",
+        "la_framecut_face_animal_016", "la_framecut_face_animal_017", "la_framecut_face_animal_018",
+        "la_framecut_face_animal_019", "la_framecut_face_animal_020", "la_framecut_face_animal_021",
+        "la_framecut_face_animal_022", "la_framecut_face_animal_023", "la_framecut_face_animal_024",
+        "la_framecut_face_animal_025", "la_framecut_face_animal_026", "la_framecut_face_animal_027",
+        "la_framecut_face_animal_028", "la_framecut_face_animal_029", "la_framecut_face_animal_030",
+        "la_framecut_face_animal_031", "la_framecut_face_animal_032", "la_framecut_face_animal_033",
+        "la_framecut_face_animal_034", "la_framecut_face_animal_035", "la_framecut_face_animal_036",
+        "la_framecut_face_animal_037", "la_framecut_face_animal_038", "la_framecut_face_animal_039",
+        "la_framecut_face_animal_040", "la_framecut_face_animal_041", "la_framecut_face_animal_042",
+        "la_framecut_face_animal_043", "la_framecut_face_animal_044", "la_framecut_face_animal_045",
+        "la_framecut_face_animal_046", "la_framecut_face_animal_047", "la_framecut_face_animal_048",
+        "la_framecut_face_animal_049", "la_framecut_face_animal_050", "la_framecut_face_animal_051",
+        "la_framecut_face_animal_052", "la_framecut_face_animal_053",
+    ],
 }
 
 from core.hof_tier import HOF_TIER  # HOF 추가는 core/hof_tier.py에서
